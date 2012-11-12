@@ -1,1 +1,0 @@
-* [Frequently Asked Questions](https://github.com/Migrii/blanket/wiki/FAQ)
